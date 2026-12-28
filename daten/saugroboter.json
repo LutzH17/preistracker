@@ -1,0 +1,127 @@
+{
+  "id": "saugroboter",
+  "name": "Saugroboter",
+  "beschreibung": "Saug-Wisch-Roboter, deren Station den Wischmopp selbst wäscht und mit warmer Luft trocknet.",
+  "geprueft": "2026-12-28",
+  "favorit": "dreame-l10s-ultra-gen-3",
+  "preisgrenzen": {
+    "wunsch": 400,
+    "hoechst": 500
+  },
+  "bewertung": {
+    "ausgangswert": 4,
+    "gewicht": 200
+  },
+  "merkmale": [
+    {
+      "feld": "haarschutz",
+      "name": "Haare in der Bürste",
+      "werte": {
+        "0": "verheddern sich häufig",
+        "1": "verheddern sich teilweise",
+        "2": "verheddern sich kaum"
+      },
+      "besser": "mehr",
+      "plus": "Haare verheddern sich weniger",
+      "minus": "Haare verheddern sich stärker"
+    },
+    {
+      "feld": "waschtemp",
+      "name": "Moppwäsche",
+      "einheit": "°C",
+      "werte": {
+        "0": "mit kaltem Wasser"
+      },
+      "besser": "mehr",
+      "plus": "wäscht den Mopp wärmer",
+      "minus": "wäscht den Mopp kälter"
+    },
+    {
+      "feld": "trocknung",
+      "name": "Trocknung mit Warmluft"
+    },
+    {
+      "feld": "saugkraft",
+      "name": "Saugkraft laut Hersteller",
+      "einheit": "Pa",
+      "besser": "mehr",
+      "plus": "mehr Saugkraft laut Hersteller",
+      "minus": "weniger Saugkraft laut Hersteller"
+    },
+    {
+      "feld": "testnote",
+      "name": "Testnote (testberichte.de)"
+    },
+    {
+      "feld": "garantie",
+      "name": "Herstellergarantie"
+    }
+  ],
+  "texte": [
+    {
+      "feld": "haare",
+      "name": "Tierhaare"
+    },
+    {
+      "feld": "kritik",
+      "name": "Kritik"
+    }
+  ],
+  "kriterien": [
+    {
+      "name": "Dreame-Generation",
+      "wert": "ab Gen 3",
+      "wirkung": "Gilt für Dreame-Modelle mit Gen-Nummer im Namen. Modelle ohne Nummer, etwa L40s oder L50, bleiben als Vergleich dabei."
+    },
+    {
+      "name": "Station wäscht den Mopp selbst",
+      "wert": "Pflicht",
+      "wirkung": "Modelle ohne diese Funktion kommen nicht in den Tracker."
+    },
+    {
+      "name": "Trocknung mit warmer Luft",
+      "wert": "Pflicht",
+      "wirkung": "Modelle, die nur mit kalter Luft trocknen, kommen nicht in den Tracker. Eine Mindesttemperatur ist nicht festgelegt."
+    },
+    {
+      "name": "Herstellergarantie",
+      "wert": "erwünscht, keine Pflicht",
+      "wirkung": "Wird im Vergleich gezeigt, schließt aber kein Modell aus."
+    }
+  ],
+  "modelle": [
+    {"id":"dreame-l10s-ultra-gen-3","name":"Dreame L10s Ultra Gen 3","sterne":4.4,"bewertungen":2200,"risiko":"Hersteller in Finanznot","risikoquelle":"https://www.smarthome-kompass.de/ratgeber/dreame-mova-krise-garantie-ersatzteile","garantie":"2 bis 3 Jahre, je nach Händler","haare":"Kurze Hundehaare sind kein Problem. Lange Haare verheddern sich häufig an der einfachen Gummibürste. Dreame verkauft dafür eine passende TriCut-Bürste mit Klingen einzeln.","haarschutz":0,"kritik":"Wäscht den Mopp nur mit kaltem Wasser und schafft eingetrocknete Flecken schlecht. Für hohe Teppiche nicht geeignet.","saugkraft":25000,"testnote":"1,3","trocknung":"ohne °C-Angabe","waschtemp":0,"quellen":["https://www.testberichte.de/p/dreame-tests/l10s-ultra-gen-3-testbericht.html","https://www.guenstiger.de/Produkt/Dreame/L10s_Ultra_Gen_3_Kit.html","https://www.mediamarkt.de/de/product/_dreame-l10s-ultra-gen-3-set-saugroboter-3011998.html","https://dein-staubsauger.de/rezension/dreame-l10s-ultra-gen-3/","https://www.netzwelt.de/dreame-l10s-ultra-gen-3/testbericht.html"]},
+    {"id":"dreame-l40s-pro-ultra","name":"Dreame L40s Pro Ultra","sterne":4.1,"bewertungen":2906,"risiko":"Hersteller in Finanznot","risikoquelle":"https://www.smarthome-kompass.de/ratgeber/dreame-mova-krise-garantie-ersatzteile","garantie":"3 Jahre","haare":"Doppelbürste mit 10 von 10 Punkten bei Haaren auf Teppich und 8,9 auf Laminat. Schwächer auf Hochflor.","haarschutz":2,"kritik":"Kleiner Wassertank im Roboter, deshalb viele Fahrten zur Station.","saugkraft":19000,"testnote":"1,7","trocknung":"65 °C","waschtemp":75,"quellen":["https://dein-staubsauger.de/rezension/dreame-l40s-pro-ultra/","https://www.testberichte.de/p/dreame-tests/l40s-pro-ultra-testbericht.html"]},
+    {"id":"dreame-l50-ultra-ae","name":"Dreame L50 Ultra AE","sterne":4.2,"bewertungen":579,"risiko":"Hersteller in Finanznot","risikoquelle":"https://www.smarthome-kompass.de/ratgeber/dreame-mova-krise-garantie-ersatzteile","garantie":"3 Jahre","haare":"Im Haartest 6,4 von 10 Punkten auf Laminat und 8,8 auf Teppich. Einzelne Haare verhedderten sich. Schwach auf Hochflor.","haarschutz":0,"kritik":"Wischt in einem Test schwach und erkennt Hindernisse nur mäßig.","testnote":"1,8","trocknung":"ohne °C-Angabe","waschtemp":100,"quellen":["https://www.smarthomeassistent.de/saugroboter/dreame-l50-ultra-ae/","https://www.testberichte.de/p/dreame-tests/l50-ultra-ae-testbericht.html"]},
+    {"id":"mova-p50-pro-ultra","name":"Mova P50 Pro Ultra","sterne":4,"bewertungen":839,"risiko":"Hersteller in Finanznot","risikoquelle":"https://www.smarthome-kompass.de/ratgeber/dreame-mova-krise-garantie-ersatzteile","garantie":"3 Jahre","haare":"Gut für kurze und mittlere Haare. Sehr lange Haare müssen mit der Schere aus der Bürste geschnitten werden.","haarschutz":0,"kritik":"Schafft keine hohen Schwellen und navigiert nicht immer zuverlässig.","saugkraft":19000,"testnote":"1,8","trocknung":"45 °C","waschtemp":75,"quellen":["https://www.testberichte.de/p/dreame-tests/mova-p50-pro-ultra-testbericht.html","https://dein-staubsauger.de/rezension/mova-p50-pro-ultra/","https://www.homeandsmart.de/mova-p50-pro-ultra-test-439025"]},
+    {"id":"roborock-qrevo-edge-2","name":"Roborock Qrevo Edge 2","sterne":4.4,"bewertungen":1793,"risiko":"","garantie":"nicht bestätigt","haare":"Geteilte Bürste, an der sich im Test weder lange Haare noch Fell festsetzten. Auf Hochflor blieben einzelne Haare liegen.","haarschutz":2,"kritik":"Eingetrocknete Flecken bleiben teils zurück, und Reiniger muss von Hand ins Wasser.","saugkraft":25000,"testnote":"1,6","trocknung":"55 °C","waschtemp":80,"quellen":["https://www.testberichte.de/p/roborock-tests/qrevo-edge-2-testbericht.html","https://dein-staubsauger.de/rezension/roborock-qrevo-edge-2/","https://www.china-gadgets.de/roborock-qrevo-edge-2-fuer-64999e-im-test-liefert-gute-reinigungsleistung/"]},
+    {"id":"mova-s70-roller","name":"Mova S70 Roller","sterne":4.2,"bewertungen":170,"risiko":"Hersteller in Finanznot","risikoquelle":"https://www.smarthome-kompass.de/ratgeber/dreame-mova-krise-garantie-ersatzteile","garantie":"3 Jahre","haare":"Kurze Haare sind kein Problem. Lange Haare wickeln sich um die Bürste und müssen regelmäßig entfernt werden.","haarschutz":0,"kritik":"Saugt auf Teppich schwach und hinterlässt feuchte Teppichkanten.","saugkraft":28000,"testnote":"1,8","trocknung":"70 °C","waschtemp":80,"quellen":["https://www.testberichte.de/p/mova-tests/s70-roller-testbericht.html","https://www.homeandsmart.de/mova-s70-roller-test-2026-saugroboter-100588"]},
+    {"id":"ecovacs-deebot-t80-omni","name":"Ecovacs Deebot T80 Omni","sterne":3.9,"bewertungen":842,"risiko":"","garantie":"2 Jahre","haare":"Löst Fell gut aus kurzem Teppich, lange Haare verheddern sich nur leicht. In einem Test umfuhr er aber ein Büschel Hundehaare, weil er es für ein Hindernis hielt.","haarschutz":1,"kritik":"Reiniger muss von Hand ins Wasser. Für hohe Teppiche nicht geeignet.","saugkraft":18000,"testnote":"1,8","trocknung":"45 °C","waschtemp":75,"quellen":["https://www.testberichte.de/p/ecovacs-tests/deebot-t80-omni-testbericht.html","https://dein-staubsauger.de/rezension/ecovacs-deebot-t80-omni/","https://www.netzwelt.de/saugroboter/ecovacs-deebot-t80-omni-testbericht.html"]},
+    {"id":"ecovacs-deebot-t90-pro-omni","name":"Ecovacs Deebot T90 Pro Omni","sterne":4.2,"bewertungen":602,"risiko":"","garantie":"2 Jahre","haare":"Bei Tierhaaren im Test nahezu perfekt, ohne Verheddern an der Bürste.","haarschutz":2,"kritik":"Schwach in Ecken und an Kanten. Die Station ist groß und laut.","saugkraft":30000,"testnote":"1,6","trocknung":"45 °C","waschtemp":75,"quellen":["https://www.testberichte.de/p/ecovacs-tests/deebot-t90-pro-omni-testbericht.html","https://dein-staubsauger.de/rezension/ecovacs-deebot-t90-pro-omni/","https://www.smarthome-kompass.de/tests/ecovacs-deebot-t90-pro-omni"]},
+    {"id":"ecovacs-deebot-x9-pro-omni","name":"Ecovacs Deebot X9 Pro Omni","sterne":3.6,"bewertungen":426,"risiko":"","garantie":"2 Jahre","haare":"Bürste verheddert kaum, im Test für Haustiere empfohlen. Ein Käufer mit vier Katzen meldet, dass die Absaugung versagte.","haarschutz":2,"kritik":"Stiftung Warentest gab nur 3,2. Käufer bemängeln App und Kundendienst.","saugkraft":16600,"testnote":"2,2","trocknung":"63 °C","waschtemp":75,"quellen":["https://www.testberichte.de/p/ecovacs-tests/deebot-x9-pro-omni-testbericht.html","https://www.guenstiger.de/Produkt/Ecovacs/Deebot_X9_Pro_Omni.html","https://www.monsterdealz.de/haushalt-garten/haushaltsgeraete/ecovacs-deebot-x9-pro-omni-joybuy/1646739"]}
+  ],
+  "preise": [
+    {"modell":"dreame-l10s-ultra-gen-3","datum":"2026-11-13","preis":329,"haendler":"MediaMarkt","quelle":"https://www.dealdoktor.de/dreame-l10s-ultra-gen-3/"},
+    {"modell":"dreame-l10s-ultra-gen-3","datum":"2026-11-16","preis":329,"haendler":"Coolblue","quelle":"https://dein-staubsauger.de/rezension/dreame-l10s-ultra-gen-3/"},
+    {"modell":"dreame-l10s-ultra-gen-3","datum":"2026-12-27","preis":499,"haendler":"MediaMarkt","quelle":"https://www.smarthomeassistent.de/saugroboter/dreame-l10s-ultra-gen-3/"},
+    {"modell":"dreame-l10s-ultra-gen-3","datum":"2026-12-28","preis":435,"haendler":"Boomstore","quelle":"https://www.testberichte.de/p/dreame-tests/l10s-ultra-gen-3-testbericht.html"},
+    {"modell":"dreame-l40s-pro-ultra","datum":"2026-09-29","preis":479,"haendler":"OTTO","quelle":"https://dein-staubsauger.de/rezension/dreame-l40s-pro-ultra/"},
+    {"modell":"dreame-l40s-pro-ultra","datum":"2026-12-27","preis":499,"haendler":"OTTO oder Amazon","quelle":"https://dein-staubsauger.de/rezension/dreame-l40s-pro-ultra/"},
+    {"modell":"dreame-l50-ultra-ae","datum":"2026-12-27","preis":429,"haendler":"MediaMarkt","quelle":"https://www.smarthomeassistent.de/saugroboter/dreame-l50-ultra-ae/"},
+    {"modell":"ecovacs-deebot-t80-omni","datum":"2026-10-06","preis":333.33,"haendler":"Geizhals-Bestpreis","quelle":"https://geizhals.de/ecovacs-deebot-t80-omni-v197825.html"},
+    {"modell":"ecovacs-deebot-t80-omni","datum":"2026-12-28","preis":339,"haendler":"Coolblue und Amazon","quelle":"https://dein-staubsauger.de/rezension/ecovacs-deebot-t80-omni/"},
+    {"modell":"ecovacs-deebot-t90-pro-omni","datum":"2026-09-29","preis":399,"haendler":"OTTO","quelle":"https://dein-staubsauger.de/rezension/ecovacs-deebot-t90-pro-omni/"},
+    {"modell":"ecovacs-deebot-t90-pro-omni","datum":"2026-12-27","preis":463.02,"haendler":"Kaufland","quelle":"https://www.testberichte.de/p/ecovacs-tests/deebot-t90-pro-omni-testbericht.html"},
+    {"modell":"ecovacs-deebot-x9-pro-omni","datum":"2026-10-11","preis":339,"haendler":"Joybuy","quelle":"https://geizhals.de/ecovacs-deebot-x9-pro-omni-saug-wischroboter-inkl-absaug-reinigungsstation-schwarz-a3487666.html"},
+    {"modell":"ecovacs-deebot-x9-pro-omni","datum":"2026-12-16","preis":299,"haendler":"Joybuy","quelle":"https://www.monsterdealz.de/haushalt-garten/haushaltsgeraete/ecovacs-deebot-x9-pro-omni-joybuy/1646739"},
+    {"modell":"ecovacs-deebot-x9-pro-omni","datum":"2026-12-27","preis":299,"haendler":"Joybuy","quelle":"https://www.testberichte.de/p/ecovacs-tests/deebot-x9-pro-omni-testbericht.html"},
+    {"modell":"mova-p50-pro-ultra","datum":"2026-11-16","preis":399,"haendler":"Alternate","quelle":"https://dein-staubsauger.de/rezension/mova-p50-pro-ultra/"},
+    {"modell":"mova-p50-pro-ultra","datum":"2026-12-18","preis":399,"haendler":"Amazon","quelle":"https://www.homeandsmart.de/mova-p50-pro-ultra-test-439025"},
+    {"modell":"mova-p50-pro-ultra","datum":"2026-12-28","preis":398.9,"haendler":"eBay-Händler, inkl. Versand","quelle":"https://www.testberichte.de/p/dreame-tests/mova-p50-pro-ultra-testbericht.html"},
+    {"modell":"mova-s70-roller","datum":"2026-10-21","preis":399,"haendler":"Amazon","quelle":"https://geizhals.de/dreame-mova-s70-roller-saug-wischroboter-inkl-absaug-reinigungsstation-schwarz-a3755800.html"},
+    {"modell":"mova-s70-roller","datum":"2026-11-20","preis":329,"haendler":"Amazon","quelle":"https://www.monsterdealz.de/haushalt-garten/haushaltsgeraete/mova-s70-roller-saug-wischroboter/1628125"},
+    {"modell":"mova-s70-roller","datum":"2026-12-28","preis":459.99,"haendler":"Kaufland","quelle":"https://www.testberichte.de/p/mova-tests/s70-roller-testbericht.html"},
+    {"modell":"roborock-qrevo-edge-2","datum":"2026-11-10","preis":499.99,"haendler":"OTTO","quelle":"https://dein-staubsauger.de/rezension/roborock-qrevo-edge-2/"},
+    {"modell":"roborock-qrevo-edge-2","datum":"2026-12-28","preis":499.99,"haendler":"OTTO","quelle":"https://dein-staubsauger.de/rezension/roborock-qrevo-edge-2/"}
+  ]
+}

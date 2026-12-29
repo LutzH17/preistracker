@@ -2,7 +2,7 @@
   "id": "saugroboter",
   "name": "Saugroboter",
   "beschreibung": "Saug-Wisch-Roboter, deren Station den Wischmopp selbst wäscht und mit warmer Luft trocknet.",
-  "geprueft": "2026-12-28",
+  "geprueft": "2026-12-29",
   "favorit": "dreame-l10s-ultra-gen-3",
   "preisgrenzen": {
     "wunsch": 400,
@@ -111,7 +111,6 @@
     {"modell":"ecovacs-deebot-t80-omni","datum":"2026-10-06","preis":333.33,"haendler":"Geizhals-Bestpreis","quelle":"https://geizhals.de/ecovacs-deebot-t80-omni-v197825.html"},
     {"modell":"ecovacs-deebot-t80-omni","datum":"2026-12-28","preis":339,"haendler":"Coolblue und Amazon","quelle":"https://dein-staubsauger.de/rezension/ecovacs-deebot-t80-omni/"},
     {"modell":"ecovacs-deebot-t90-pro-omni","datum":"2026-09-29","preis":399,"haendler":"OTTO","quelle":"https://dein-staubsauger.de/rezension/ecovacs-deebot-t90-pro-omni/"},
-    {"modell":"ecovacs-deebot-t90-pro-omni","datum":"2026-12-27","preis":463.02,"haendler":"Kaufland","quelle":"https://www.testberichte.de/p/ecovacs-tests/deebot-t90-pro-omni-testbericht.html"},
     {"modell":"ecovacs-deebot-x9-pro-omni","datum":"2026-10-11","preis":339,"haendler":"Joybuy","quelle":"https://geizhals.de/ecovacs-deebot-x9-pro-omni-saug-wischroboter-inkl-absaug-reinigungsstation-schwarz-a3487666.html"},
     {"modell":"ecovacs-deebot-x9-pro-omni","datum":"2026-12-16","preis":299,"haendler":"Joybuy","quelle":"https://www.monsterdealz.de/haushalt-garten/haushaltsgeraete/ecovacs-deebot-x9-pro-omni-joybuy/1646739"},
     {"modell":"ecovacs-deebot-x9-pro-omni","datum":"2026-12-27","preis":299,"haendler":"Joybuy","quelle":"https://www.testberichte.de/p/ecovacs-tests/deebot-x9-pro-omni-testbericht.html"},
@@ -122,6 +121,14 @@
     {"modell":"mova-s70-roller","datum":"2026-11-20","preis":329,"haendler":"Amazon","quelle":"https://www.monsterdealz.de/haushalt-garten/haushaltsgeraete/mova-s70-roller-saug-wischroboter/1628125"},
     {"modell":"mova-s70-roller","datum":"2026-12-28","preis":459.99,"haendler":"Kaufland","quelle":"https://www.testberichte.de/p/mova-tests/s70-roller-testbericht.html"},
     {"modell":"roborock-qrevo-edge-2","datum":"2026-11-10","preis":499.99,"haendler":"OTTO","quelle":"https://dein-staubsauger.de/rezension/roborock-qrevo-edge-2/"},
-    {"modell":"roborock-qrevo-edge-2","datum":"2026-12-28","preis":499.99,"haendler":"OTTO","quelle":"https://dein-staubsauger.de/rezension/roborock-qrevo-edge-2/"}
+    {"modell":"roborock-qrevo-edge-2","datum":"2026-12-28","preis":499.99,"haendler":"OTTO","quelle":"https://dein-staubsauger.de/rezension/roborock-qrevo-edge-2/"},
+    {"modell":"dreame-l10s-ultra-gen-3","datum":"2026-12-29","preis":435,"haendler":"Boomstore","quelle":"https://preisvergleich.check24.de/ul/staubsauger-roboter/8CW0CMTHT5AZR-dreame-l10s-ultra-gen-3-saugroboter-mit-25000-pa-saugleistung-selbstreinigender-basisstation-und-wischfunktion.html"},
+    {"modell":"ecovacs-deebot-x9-pro-omni","datum":"2026-12-29","preis":299,"haendler":"Joybuy","quelle":"https://www.testberichte.de/p/ecovacs-tests/deebot-x9-pro-omni-testbericht.html"},
+    {"modell":"ecovacs-deebot-t80-omni","datum":"2026-12-29","preis":339,"haendler":"Coolblue","quelle":"https://dein-staubsauger.de/rezension/ecovacs-deebot-t80-omni/"},
+    {"modell":"ecovacs-deebot-t90-pro-omni","datum":"2026-12-28","preis":399,"haendler":"Amazon","quelle":"https://dein-staubsauger.de/rezension/ecovacs-deebot-t90-pro-omni/"},
+    {"modell":"dreame-l50-ultra-ae","datum":"2026-12-28","preis":429,"haendler":"Quelle","quelle":"https://www.smarthomeassistent.de/saugroboter/dreame-l50-ultra-ae/"},
+    {"modell":"mova-s70-roller","datum":"2026-12-29","preis":459.99,"haendler":"Kaufland","quelle":"https://www.testberichte.de/p/mova-tests/s70-roller-testbericht.html"},
+    {"modell":"dreame-l40s-pro-ultra","datum":"2026-12-28","preis":649.99,"haendler":"eBay-Händler","quelle":"https://www.testberichte.de/p/dreame-tests/l40s-pro-ultra-testbericht.html"},
+    {"modell":"roborock-qrevo-edge-2","datum":"2026-12-29","preis":499.99,"haendler":"Roborock und Kaufland","quelle":"https://www.testberichte.de/p/roborock-tests/qrevo-edge-2-testbericht.html"}
   ]
 }

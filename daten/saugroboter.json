@@ -2,7 +2,7 @@
   "id": "saugroboter",
   "name": "Saugroboter",
   "beschreibung": "Saug-Wisch-Roboter, deren Station den Wischmopp selbst wäscht und mit warmer Luft trocknet.",
-  "geprueft": "2026-12-29",
+  "geprueft": "2026-12-30",
   "favorit": "dreame-l10s-ultra-gen-3",
   "preisgrenzen": {
     "wunsch": 400,
@@ -129,6 +129,13 @@
     {"modell":"dreame-l50-ultra-ae","datum":"2026-12-28","preis":429,"haendler":"Quelle","quelle":"https://www.smarthomeassistent.de/saugroboter/dreame-l50-ultra-ae/"},
     {"modell":"mova-s70-roller","datum":"2026-12-29","preis":459.99,"haendler":"Kaufland","quelle":"https://www.testberichte.de/p/mova-tests/s70-roller-testbericht.html"},
     {"modell":"dreame-l40s-pro-ultra","datum":"2026-12-28","preis":649.99,"haendler":"eBay-Händler","quelle":"https://www.testberichte.de/p/dreame-tests/l40s-pro-ultra-testbericht.html"},
-    {"modell":"roborock-qrevo-edge-2","datum":"2026-12-29","preis":499.99,"haendler":"Roborock und Kaufland","quelle":"https://www.testberichte.de/p/roborock-tests/qrevo-edge-2-testbericht.html"}
+    {"modell":"roborock-qrevo-edge-2","datum":"2026-12-29","preis":499.99,"haendler":"Roborock und Kaufland","quelle":"https://www.testberichte.de/p/roborock-tests/qrevo-edge-2-testbericht.html"},
+    {"modell":"dreame-l10s-ultra-gen-3","datum":"2026-12-30","preis":435,"haendler":"Boomstore","quelle":"https://preisvergleich.check24.de/ul/staubsauger-roboter/8CW0CMTHT5AZR-dreame-l10s-ultra-gen-3-saugroboter-mit-25000-pa-saugleistung-selbstreinigender-basisstation-und-wischfunktion.html"},
+    {"modell":"ecovacs-deebot-t80-omni","datum":"2026-12-30","preis":339,"haendler":"Coolblue","quelle":"https://dein-staubsauger.de/rezension/ecovacs-deebot-t80-omni/"},
+    {"modell":"ecovacs-deebot-t90-pro-omni","datum":"2026-12-30","preis":399,"haendler":"Amazon","quelle":"https://dein-staubsauger.de/rezension/ecovacs-deebot-t90-pro-omni/"},
+    {"modell":"dreame-l50-ultra-ae","datum":"2026-12-29","preis":491.36,"haendler":"Galaxus","quelle":"https://www.smarthomeassistent.de/saugroboter/dreame-l50-ultra-ae/"},
+    {"modell":"mova-p50-pro-ultra","datum":"2026-12-30","preis":438.9,"haendler":"eBay-Händler, inkl. Versand","quelle":"https://www.testberichte.de/p/dreame-tests/mova-p50-pro-ultra-testbericht.html"},
+    {"modell":"dreame-l40s-pro-ultra","datum":"2026-12-30","preis":649.99,"haendler":"eBay-Händler","quelle":"https://www.testberichte.de/p/dreame-tests/l40s-pro-ultra-testbericht.html"},
+    {"modell":"roborock-qrevo-edge-2","datum":"2026-12-30","preis":499.99,"haendler":"Roborock und Kaufland","quelle":"https://www.testberichte.de/p/roborock-tests/qrevo-edge-2-testbericht.html"}
   ]
 }

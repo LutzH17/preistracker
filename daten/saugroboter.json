@@ -2,7 +2,7 @@
   "id": "saugroboter",
   "name": "Saugroboter",
   "beschreibung": "Saug-Wisch-Roboter, deren Station den Wischmopp selbst wäscht und mit warmer Luft trocknet.",
-  "geprueft": "2027-01-01",
+  "geprueft": "2027-01-02",
   "favorit": "dreame-l10s-ultra-gen-3",
   "preisgrenzen": {
     "wunsch": 400,
@@ -153,6 +153,12 @@
     {"modell":"mova-p50-pro-ultra","datum":"2027-01-01","preis":438.9,"haendler":"eBay-Händler, inkl. Versand","quelle":"https://www.testberichte.de/p/dreame-tests/mova-p50-pro-ultra-testbericht.html"},
     {"modell":"dreame-l50-ultra-ae","datum":"2027-01-01","preis":459,"haendler":"MediaMarkt","quelle":"https://www.smarthomeassistent.de/saugroboter/dreame-l50-ultra-ae/"},
     {"modell":"roborock-qrevo-edge-2","datum":"2027-01-01","preis":499.99,"haendler":"Roborock und Kaufland","quelle":"https://www.testberichte.de/p/roborock-tests/qrevo-edge-2-testbericht.html"},
-    {"modell":"dreame-l40s-pro-ultra","datum":"2027-01-01","preis":649.99,"haendler":"eBay-Händler","quelle":"https://www.testberichte.de/p/dreame-tests/l40s-pro-ultra-testbericht.html"}
+    {"modell":"dreame-l40s-pro-ultra","datum":"2027-01-01","preis":649.99,"haendler":"eBay-Händler","quelle":"https://www.testberichte.de/p/dreame-tests/l40s-pro-ultra-testbericht.html"},
+    {"modell":"dreame-l10s-ultra-gen-3","datum":"2027-01-02","preis":359,"haendler":"MediaMarkt und Saturn","quelle":"https://www.guenstiger.de/Produkt/Dreame/L10s_Ultra_Gen_3_Kit.html"},
+    {"modell":"ecovacs-deebot-t80-omni","datum":"2027-01-02","preis":339,"haendler":"Amazon","quelle":"https://www.testberichte.de/p/ecovacs-tests/deebot-t80-omni-testbericht.html"},
+    {"modell":"ecovacs-deebot-t90-pro-omni","datum":"2027-01-02","preis":399,"haendler":"Amazon","quelle":"https://dein-staubsauger.de/rezension/ecovacs-deebot-t90-pro-omni/"},
+    {"modell":"mova-p50-pro-ultra","datum":"2027-01-02","preis":438.9,"haendler":"eBay-Händler, inkl. Versand","quelle":"https://www.testberichte.de/p/dreame-tests/mova-p50-pro-ultra-testbericht.html"},
+    {"modell":"roborock-qrevo-edge-2","datum":"2027-01-02","preis":499.99,"haendler":"Roborock und Kaufland","quelle":"https://www.testberichte.de/p/roborock-tests/qrevo-edge-2-testbericht.html"},
+    {"modell":"dreame-l40s-pro-ultra","datum":"2027-01-02","preis":649.99,"haendler":"eBay-Händler","quelle":"https://www.testberichte.de/p/dreame-tests/l40s-pro-ultra-testbericht.html"}
   ]
 }
